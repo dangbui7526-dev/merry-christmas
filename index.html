@@ -2054,6 +2054,9 @@
 
         function triggerTreeDisperseAndGreeting() {
             if (currentStage !== 'tree') return;
+            if (!isMusicPlaying) {
+                toggleMusic();
+            }
             currentStage = 'dispersing';
             document.getElementById('tree-prompt').classList.add('hidden-prompt');
 
